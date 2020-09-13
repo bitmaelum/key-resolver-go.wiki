@@ -17,7 +17,7 @@ This should be pretty much the flow of the keyserver:
 		No:
 			return 401: no create without mutate-signature
 	No:
-		Without organisation?
+		Without organisation? -- ISSUE: We only have a sha256 hash, no info if the address is part of an organisation!!!
 		Yes:
 			Create account
 			return 201: creation ok
